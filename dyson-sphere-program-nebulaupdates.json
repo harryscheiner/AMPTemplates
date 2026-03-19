@@ -1,0 +1,13 @@
+[
+    {
+        "UpdateStageName": "Download DSP via SteamCMD",
+        "UpdateSourcePlatform": "Windows",
+        "UpdateSource": "SteamCMD",
+        "UpdateSourceData": "1366540",
+        "UnzipUpdateSource": false,
+        "OverwriteExistingFiles": true,
+        "ForceDownloadPlatform": "Windows",
+        "DeleteAfterExtract": false,
+        "OneShot": false
+    }
+]

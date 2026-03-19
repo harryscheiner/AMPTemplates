@@ -1,0 +1,73 @@
+[
+    {
+        "DisplayName": "Load Latest Save",
+        "Category": "Save Management",
+        "Description": "Automatically load the most recently modified save file on startup. Mutually exclusive with Save Name.",
+        "Keywords": "load,latest,save",
+        "FieldName": "loadLatest",
+        "InputType": "checkbox",
+        "IsFlagArgument": true,
+        "ParamFieldName": "loadLatest",
+        "IncludeInCommandLine": true,
+        "DefaultValue": "-load-latest",
+        "Placeholder": "-load-latest",
+        "Suffix": "",
+        "Hidden": false,
+        "SkipIfEmpty": false,
+        "EnumValues": {
+            "True": "True",
+            "False": "False"
+        }
+    },
+    {
+        "DisplayName": "Save Name",
+        "Category": "Save Management",
+        "Description": "Load a specific save file by name. Leave blank if Load Latest Save is enabled. Mutually exclusive with Load Latest Save.",
+        "Keywords": "save,name",
+        "FieldName": "load",
+        "InputType": "text",
+        "IsFlagArgument": false,
+        "ParamFieldName": "load",
+        "IncludeInCommandLine": true,
+        "DefaultValue": "",
+        "Placeholder": "",
+        "Suffix": "",
+        "Hidden": false,
+        "SkipIfEmpty": true,
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Logic UPS",
+        "Category": "Performance",
+        "Description": "Server logic update rate in frames per second. Valid range: 5-240.",
+        "Keywords": "logic,ups",
+        "FieldName": "ups",
+        "InputType": "number",
+        "IsFlagArgument": false,
+        "ParamFieldName": "ups",
+        "IncludeInCommandLine": true,
+        "DefaultValue": "60",
+        "Placeholder": "60",
+        "Suffix": "",
+        "Hidden": false,
+        "SkipIfEmpty": false,
+        "EnumValues": {}
+    },
+    {
+        "DisplayName": "Log File Path",
+        "Category": "Logging",
+        "Description": "Path to write server log output. Leave blank to disable file logging.",
+        "Keywords": "log,file,path",
+        "FieldName": "logFile",
+        "InputType": "text",
+        "IsFlagArgument": false,
+        "ParamFieldName": "logFile",
+        "IncludeInCommandLine": true,
+        "DefaultValue": "",
+        "Placeholder": "",
+        "Suffix": "",
+        "Hidden": false,
+        "SkipIfEmpty": true,
+        "EnumValues": {}
+    }
+]
